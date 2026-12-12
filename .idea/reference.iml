@@ -25,5 +25,6 @@
     <orderEntry type="library" scope="RUNTIME" name="runtime" level="project" />
     <orderEntry type="library" scope="TEST" name="test" level="project" />
     <orderEntry type="module" module-name="api" exported="" />
+    <orderEntry type="module" module-name="traits" />
   </component>
 </module>

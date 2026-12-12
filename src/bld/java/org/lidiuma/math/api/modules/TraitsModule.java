@@ -41,7 +41,8 @@ public final class TraitsModule extends MathApiModule {
 
         scope(compile)
                 .include(module("org.jspecify", "jspecify", version(1, 0, 0)))
-                .include(module("org.lidiuma.math", "math-api", version(1, 0, 0, "rc3")));
+                .include(localModule(API.buildDistDirectory().getPath()));
+//                .include(module("org.lidiuma.math", "math-api", version(1, 0, 0, "rc3")));
 
         addAttributesToJar(jarOperation(), version());
         addAttributesToJar(jarSourcesOperation(), version());
@@ -82,5 +83,11 @@ public final class TraitsModule extends MathApiModule {
     public void publish() throws Exception {
         patchDependencies(this);
         super.publish();
+    }
+
+    @Override
+    public void compile() throws Exception {
+        API.jar();
+        super.compile();
     }
 }
