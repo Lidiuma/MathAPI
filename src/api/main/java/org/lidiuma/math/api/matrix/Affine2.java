@@ -18,7 +18,7 @@ package org.lidiuma.math.api.matrix;
 
 /// Specialized [Matrix3] interface for 2D operations.
 /// @param <N> the numeric type (e.g., [Integer], [Double]).
-public interface Affine2<N> extends Matrix3<N> {
+public interface Affine2<N> extends Matrix3<N> { // TODO Affine2 -> Matrix2x3
 
     /// Row 2, Column 0 accessor.
     /// @return Always returns 0.
