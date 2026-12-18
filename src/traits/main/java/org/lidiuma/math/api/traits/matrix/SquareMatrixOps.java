@@ -26,6 +26,11 @@ public interface SquareMatrixOps<
         V extends Vector<N>,
         N> extends MatrixOps<M, V, N> {
 
+    /// Creates a scaling matrix from the provided scale.
+    /// @param scale how much scaling to apply.
+    /// @return the scale matrix.
+    M fromScale(V scale);
+
     /// @return the identity matrix.
     M identity();
 

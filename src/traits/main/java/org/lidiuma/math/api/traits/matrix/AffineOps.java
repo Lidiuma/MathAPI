@@ -29,9 +29,4 @@ public interface AffineOps<
     /// @param translation how much translation to apply.
     /// @return the translation matrix.
     M fromTranslation(V translation);
-
-    /// Creates a scaling affine matrix from the provided scale.
-    /// @param scale how much scaling to apply.
-    /// @return the scale matrix.
-    M fromScale(V scale);
 }
