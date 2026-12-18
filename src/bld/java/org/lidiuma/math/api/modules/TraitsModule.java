@@ -52,7 +52,7 @@ public final class TraitsModule extends MathApiModule {
         compileOperation().compileOptions().parameters();
 
         // The credentials for publishing.
-        publishOperation().repositories(CENTRAL_RELEASES.withCredentials(
+        publishOperation().repositories(CENTRAL_SNAPSHOTS.withCredentials(
                 property("sonatype.username"),
                 property("sonatype.password")
         )).info(publishInfo());

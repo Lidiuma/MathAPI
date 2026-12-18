@@ -21,12 +21,63 @@ import org.lidiuma.math.api.vector.Vector;
 
 /// Common operations for Affine matrices.
 public interface AffineOps<
-        M extends SquareMatrix<N>,
+        A extends SquareMatrix<N>,
         V extends Vector<N>,
-        N> extends SquareMatrixOps<M, V, N> {
+        N> extends SquareMatrixOps<A, V, N> {
 
     /// Creates a translation affine matrix from the provided translation.
     /// @param translation how much translation to apply.
     /// @return the translation matrix.
-    M fromTranslation(V translation);
+    A fromTranslation(V translation);
+
+    @Override
+    A fromScale(V scale);
+
+    @Override
+    A identity();
+
+    @Override
+    A zero();
+
+    @Override
+    A one();
+
+    @Override
+    N determinant(A affine);
+
+    @Override
+    A inverse(A affine) throws ArithmeticException;
+
+    @Override
+    A normalMatrix(A affine) throws ArithmeticException;
+
+    @Override
+    boolean isSingular(A affine);
+
+    @Override
+    A transpose(A affine);
+
+    @Override
+    A add(A affine1, A affine2);
+
+    @Override
+    A subtract(A affine1, A affine2);
+
+    @Override
+    A multiply(A affine, N scalar);
+
+    @Override
+    V multiply(A affine, V vector);
+
+    @Override
+    A multiply(A affine1, A affine2);
+
+    @Override
+    A divide(A affine1, A affine2) throws ArithmeticException;
+
+    @Override
+    A remainder(A affine1, A affine2);
+
+    @Override
+    A negated(A affine);
 }
