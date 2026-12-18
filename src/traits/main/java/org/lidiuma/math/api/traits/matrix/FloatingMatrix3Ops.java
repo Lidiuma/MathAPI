@@ -54,13 +54,13 @@ public interface FloatingMatrix3Ops<
     M one();
 
     @Override
-    V column0();
+    V column0(M matrix);
 
     @Override
-    V column1();
+    V column1(M matrix);
 
     @Override
-    V column2();
+    V column2(M matrix);
 
     @Override
     M transpose(M matrix);

@@ -72,22 +72,22 @@ public interface FloatingAffine3Ops<
     /* ======== Getters ======== */
 
     @Override
-    M3 matrix3();
+    M3 matrix3(A3 affine);
 
     @Override
-    V3 translation();
+    V3 translation(A3 affine);
 
     @Override
-    V3 column0();
+    V3 column0(A3 affine);
 
     @Override
-    V3 column1();
+    V3 column1(A3 affine);
 
     @Override
-    V3 column2();
+    V3 column2(A3 affine);
 
     @Override
-    V3 column3();
+    V3 column3(A3 affine);
 
     /* ======== Operations ======== */
 

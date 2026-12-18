@@ -66,27 +66,27 @@ public interface Affine3Ops<
 
     /// Extracts the linear part [M3] from [A3].
     /// @return the linear [M3] part of this affine matrix.
-    M3 matrix3();
+    M3 matrix3(A3 affine);
 
     /// Extracts the translation part [V3] from [A3].
     /// @return the translation [V3] part of this affine matrix.
-    V3 translation();
+    V3 translation(A3 affine);
 
     /// Extracts the first column as a [V3] from [A3].
     /// @return a [V3] having assigned `x = m00, y = m10, z = m20`.
-    V3 column0();
+    V3 column0(A3 affine);
 
     /// Extracts the second column as a [V3] from [A3].
     /// @return a [V3] having assigned `x = m01, y = m11, z = m21`.
-    V3 column1();
+    V3 column1(A3 affine);
 
     /// Extracts the third column as a [V3] from [A3].
     /// @return a [V3] having assigned `x = m02, y = m12, z = m22`.
-    V3 column2();
+    V3 column2(A3 affine);
 
-    /// Extracts the fourth column as a [V3] from [A3]. Equivalent to [#translation()].
+    /// Extracts the fourth column as a [V3] from [A3]. Equivalent to [#translation(A3)].
     /// @return a [V3] having assigned `x = m03, y = m13, z = m23`.
-    V3 column3();
+    V3 column3(A3 affine);
 
     /* ======== Operations ======== */
 

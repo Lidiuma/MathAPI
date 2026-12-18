@@ -55,15 +55,15 @@ public interface Matrix3Ops<
 
     /// Extracts the first column as a [V] from [M].
     /// @return a [V] having assigned `x = m00, y = m10, z = m20`.
-    V column0();
+    V column0(M matrix);
 
     /// Extracts the second column as a [V] from [M].
     /// @return a [V] having assigned `x = m01, y = m11, z = m21`.
-    V column1();
+    V column1(M matrix);
 
     /// Extracts the third column as a [V] from [M].
     /// @return a [V] having assigned `x = m02, y = m12, z = m22`.
-    V column2();
+    V column2(M matrix);
 
     /* ======== Operations ======== */
 
