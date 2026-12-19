@@ -86,6 +86,9 @@ public interface FloatingAffine2Ops<
     /* ======== Operations ======== */
 
     @Override
+    A2 transpose(A2 affine);
+
+    @Override
     N determinant(A2 affine);
 
     @Override
@@ -96,9 +99,6 @@ public interface FloatingAffine2Ops<
 
     @Override
     boolean isSingular(A2 affine);
-
-    @Override
-    A2 transpose(A2 affine);
 
     @Override
     A2 add(A2 affine1, A2 affine2);

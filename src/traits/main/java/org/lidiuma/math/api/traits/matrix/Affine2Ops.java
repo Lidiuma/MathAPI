@@ -83,6 +83,11 @@ public interface Affine2Ops<
 
     /* ======== Operations ======== */
 
+    /// Transposes the 2x2 sub-matrix (linear part) of this affine matrix, ignoring the translation part.
+    /// @return the transposed affine matrix.
+    @Override
+    A2 transpose(A2 affine);
+
     @Override
     N determinant(A2 affine);
 
@@ -94,11 +99,6 @@ public interface Affine2Ops<
 
     @Override
     boolean isSingular(A2 affine);
-
-    /// Transposes the 2x2 sub-matrix (linear part) of this affine matrix, ignoring the translation part.
-    /// @return the transposed affine matrix.
-    @Override
-    A2 transpose(A2 affine);
 
     @Override
     A2 add(A2 affine1, A2 affine2);

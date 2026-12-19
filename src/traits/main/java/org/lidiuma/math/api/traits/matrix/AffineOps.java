@@ -43,6 +43,9 @@ public interface AffineOps<
     A one();
 
     @Override
+    A transpose(A affine);
+
+    @Override
     N determinant(A affine);
 
     @Override
@@ -53,9 +56,6 @@ public interface AffineOps<
 
     @Override
     boolean isSingular(A affine);
-
-    @Override
-    A transpose(A affine);
 
     @Override
     A add(A affine1, A affine2);
