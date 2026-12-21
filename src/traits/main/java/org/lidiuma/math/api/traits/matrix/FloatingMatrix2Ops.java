@@ -18,7 +18,6 @@ package org.lidiuma.math.api.traits.matrix;
 
 import org.lidiuma.math.api.matrix.Matrix2;
 import org.lidiuma.math.api.rotation.Angle;
-import org.lidiuma.math.api.traits.vector.VectorOps;
 import org.lidiuma.math.api.vector.Vector2;
 
 public interface FloatingMatrix2Ops<
@@ -103,7 +102,4 @@ public interface FloatingMatrix2Ops<
 
     @Override
     M negated(M matrix);
-
-    @Override
-    VectorOps<V, N> vectorOps();
 }

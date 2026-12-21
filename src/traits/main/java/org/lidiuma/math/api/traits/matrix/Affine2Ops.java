@@ -18,7 +18,6 @@ package org.lidiuma.math.api.traits.matrix;
 
 import org.lidiuma.math.api.matrix.Affine2;
 import org.lidiuma.math.api.matrix.Matrix2;
-import org.lidiuma.math.api.traits.vector.VectorOps;
 import org.lidiuma.math.api.vector.Vector2;
 
 /// Operations for [Affine2], specialized for 2D transformation.
@@ -123,7 +122,4 @@ public interface Affine2Ops<
 
     @Override
     A2 negated(A2 affine);
-
-    @Override
-    VectorOps<V2, N> vectorOps();
 }

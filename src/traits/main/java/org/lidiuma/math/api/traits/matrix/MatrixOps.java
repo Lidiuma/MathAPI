@@ -19,7 +19,6 @@ package org.lidiuma.math.api.traits.matrix;
 import org.lidiuma.math.api.matrix.Matrix;
 import org.lidiuma.math.api.vector.Vector;
 import org.lidiuma.math.api.traits.numeric.Numerical;
-import org.lidiuma.math.api.traits.vector.VectorOps;
 
 /// Standard [Matrix] operations.
 public interface MatrixOps<
@@ -55,7 +54,4 @@ public interface MatrixOps<
     default M divide(M op1, M op2) throws ArithmeticException {
         throw new ArithmeticException("Division by non-square matrices is not possible.");
     }
-
-    /// Returns the vector [V] implementation of [VectorOps].
-    VectorOps<V, N> vectorOps();
 }
